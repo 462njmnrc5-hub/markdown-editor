@@ -1,0 +1,19 @@
+# Build output
+build/
+dist/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.spec
+nuitka-crash-report.xml
+
+# IDE / Editor
+.claude/
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+Desktop.ini
